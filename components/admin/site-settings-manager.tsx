@@ -213,7 +213,7 @@ export function SiteSettingsManager() {
               <div className="relative w-32 h-32 mx-auto border rounded-full overflow-hidden bg-muted">
                 <Image
                   key={profileImage.type === "file" ? filePreviewUrl ?? "" : profileImage.value}
-                  src={profileImage.type === "file" ? filePreviewUrl ?? "" : profileImage.value || "/placeholder.svg?height=128&width=128"}
+                  src={profileImage.type === "file" ? filePreviewUrl ?? "" : profileImage.value || "/placeholder.svg"}
                   alt="Profile"
                   fill
                   className="object-cover"

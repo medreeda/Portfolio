@@ -99,7 +99,7 @@ export function HeroSection() {
               <div className="w-80 h-80 rounded-full bg-gradient-to-br from-primary/20 to-secondary/20 p-2">
                 <div className="w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-primary to-secondary p-1">
                   <Image
-                    src={siteSettings.profileImage || "/placeholder.svg?height=300&width=300"}
+                    src={siteSettings.profileImage || "/placeholder.svg"}
                     alt="Mohamed Reda"
                     width={300}
                     height={300}

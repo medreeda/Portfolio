@@ -293,7 +293,7 @@ export const getDynamicTranslations = (lang: Language) => {
           technologies: project.technologies || [],
           github: project.github || "",
           demo: project.demo || "",
-          image: project.image || "/placeholder.svg?height=200&width=300",
+          image: project.image || "/placeholder.svg",
         })),
         buttons: staticTranslations[lang].projects.buttons,
       },

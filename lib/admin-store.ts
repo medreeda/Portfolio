@@ -137,7 +137,7 @@ const defaultProjects: ProjectData[] = [
       fr: "Un tableau de bord d'administration moderne pour gérer les produits, commandes et clients. Construit avec React, Next.js et Tailwind CSS.",
       ar: "لوحة تحكم إدارية حديثة لإدارة المنتجات والطلبات والعملاء. مبنية باستخدام React و Next.js و Tailwind CSS.",
     },
-    image: "/placeholder.svg?height=200&width=300",
+    image: "/placeholder.svg",
     technologies: ["Next.js", "React", "Tailwind CSS", "Supabase"],
     github: "#",
     demo: "#",
@@ -154,7 +154,7 @@ const defaultProjects: ProjectData[] = [
       fr: "Une application collaborative de gestion de tâches avec mises à jour en temps réel. Fonctionnalités de glisser-déposer et collaboration d'équipe.",
       ar: "تطبيق تعاوني لإدارة المهام مع تحديثات فورية. يتضمن وظائف السحب والإفلات والتعاون الجماعي.",
     },
-    image: "/placeholder.svg?height=200&width=300",
+    image: "/placeholder.svg",
     technologies: ["React", "Node.js", "Socket.io", "MongoDB"],
     github: "#",
     demo: "#",
@@ -171,7 +171,7 @@ const defaultProjects: ProjectData[] = [
       fr: "Une application météo responsive qui fournit la météo actuelle et les prévisions sur 7 jours. Inclut la détection météo basée على الموقع.",
       ar: "تطبيق طقس متجاوب يوفر الطقس الحالي وتوقعات 7 أيام. يتضمن كشف الطقس المبني على الموقع.",
     },
-    image: "/placeholder.svg?height=200&width=300",
+    image: "/placeholder.svg",
     technologies: ["JavaScript", "HTML", "CSS", "Weather API"],
     github: "#",
     demo: "#",
@@ -238,7 +238,7 @@ const defaultContactMessages: ContactMessage[] = [
 ]
 
 const defaultSiteSettings: SiteSettings = {
-  profileImage: "/placeholder.svg?height=300&width=300",
+  profileImage: "/placeholder.svg",
   logoImage: "",
   logoText: "MR",
 }

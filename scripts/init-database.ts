@@ -52,7 +52,7 @@ async function initializeDatabase() {
       update: {},
       create: {
         id: "default",
-        profileImage: "/placeholder.svg?height=300&width=300",
+        profileImage: "/placeholder.svg",
         logoImage: "",
         logoText: "MR",
       },
@@ -164,7 +164,7 @@ async function initializeDatabase() {
           "Un tableau de bord d'administration moderne pour gérer les produits, commandes et clients. Construit avec React, Next.js et Tailwind CSS.",
         descriptionAr:
           "لوحة تحكم إدارية حديثة لإدارة المنتجات والطلبات والعملاء. مبنية باستخدام React و Next.js و Tailwind CSS.",
-        image: "/placeholder.svg?height=200&width=300",
+        image: "/placeholder.svg",
         technologies: ["Next.js", "React", "Tailwind CSS", "Supabase"],
         githubUrl: "#",
         demoUrl: "#",
@@ -178,7 +178,7 @@ async function initializeDatabase() {
         descriptionFr:
           "Une application collaborative de gestion de tâches avec mises à jour en temps réel. Fonctionnalités de glisser-déposer et collaboration d'équipe.",
         descriptionAr: "تطبيق تعاوني لإدارة المهام مع تحديثات فورية. يتضمن وظائف السحب والإفلات والتعاون الجماعي.",
-        image: "/placeholder.svg?height=200&width=300",
+        image: "/placeholder.svg",
         technologies: ["React", "Node.js", "Socket.io", "MongoDB"],
         githubUrl: "#",
         demoUrl: "#",

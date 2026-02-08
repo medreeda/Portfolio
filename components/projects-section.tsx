@@ -82,7 +82,7 @@ export function ProjectsSection() {
                 <CardHeader className="p-0">
                   <div className="relative overflow-hidden rounded-t-lg">
                     <Image
-                      src="/placeholder.svg?height=200&width=300"
+                      src="/placeholder.svg"
                       alt={project.title}
                       width={300}
                       height={200}

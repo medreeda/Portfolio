@@ -104,7 +104,7 @@ export function ProjectsManager() {
   const emptyProject = {
     title: { en: "", fr: "", ar: "" },
     description: { en: "", fr: "", ar: "" },
-    image: "/placeholder.svg?height=200&width=300",
+    image: "/placeholder.svg",
     technologies: [],
     github: "",
     demo: "",
